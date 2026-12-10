@@ -1,0 +1,22 @@
+# FaqRoute Tech knowledge base. Each Q/A block is one Chroma chunk.
+
+Q: How do I connect to the company VPN?
+A: Install the company VPN client from the software center. Sign in with your work email and approve the MFA prompt on your phone. Use the VPN whenever you access internal tools off the office network.
+
+Q: My VPN is not connecting. What should I do?
+A: Check internet connectivity first. Update the VPN client, then reboot. If MFA fails, reset it from Account > Security. If it still fails, open a Tech ticket with your OS version and the exact error message.
+
+Q: How do I reset my work laptop password?
+A: On the lock screen choose Forgot password and follow the MFA steps. If you are off the network, connect to VPN on another device or call Tech support. Do not share your password in email or chat.
+
+Q: How do I get access to GitHub or GitLab?
+A: Ask your manager to raise an access request in the Tech portal with the repo name and read or write role. Access is usually granted within 1 business day after manager approval.
+
+Q: The office Wi-Fi keeps dropping.
+A: Forget the network and reconnect to CorpWiFi using your work email. Avoid the Guest network for internal tools. If it still drops, note the time and floor and open a Tech ticket.
+
+Q: How do I request a new software license?
+A: Open Tech portal > Software > Request license. Include the tool name, business reason, and manager email. Unapproved personal software must not be installed on work laptops.
+
+Q: Who do I contact for a production outage?
+A: If a customer-facing system is down, post in the #incidents Slack channel and call the on-call number on the Tech wiki. Include service name, start time, and impact. Do not restart production servers without on-call approval.

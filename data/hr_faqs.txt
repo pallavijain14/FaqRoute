@@ -1,0 +1,22 @@
+# FaqRoute HR knowledge base. Each Q/A block is one Chroma chunk.
+
+Q: How many leave days do I get per year?
+A: Full-time employees get 20 days of paid leave per calendar year. Unused leave up to 5 days can carry over to January. Interns get 10 days. Apply in the HR portal under Leave > New request.
+
+Q: How do I apply for sick leave?
+A: Log the absence in the HR portal on the same day if possible. For 3 or more consecutive days, upload a medical certificate. Sick leave does not reduce your annual leave balance.
+
+Q: What is the work-from-home policy?
+A: Teams may work from home up to 2 days per week with manager approval. Core hours are 11 AM to 4 PM local time. Request WFH in the HR portal at least 1 day in advance.
+
+Q: How do I update my bank details for salary?
+A: Open HR portal > Payroll > Bank details. Changes submitted before the 10th of the month apply to that month's salary. You may be asked to upload a cancelled cheque.
+
+Q: How do I get a joining letter or employment letter?
+A: Raise a request in HR portal > Documents > Employment letter. Standard letters are issued within 2 business days. For visa or loan letters, mention the purpose in the request.
+
+Q: What is the notice period?
+A: The standard notice period is 30 days for most roles and 60 days for manager level and above. Buyout is allowed only with HR and manager approval. Resign in the HR portal under Exit.
+
+Q: Who do I contact for payroll issues?
+A: Email payroll@example.com with your employee ID and the pay period. Live HR chat is Monday to Friday, 10 AM to 5 PM. Do not share full bank account numbers in chat.

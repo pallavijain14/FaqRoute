@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+openai
+pydantic-settings
+python-dotenv
+sentence-transformers
+chromadb
+langgraph
+langchain-core
+langchain
+langchain-openai
