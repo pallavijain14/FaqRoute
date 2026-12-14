@@ -149,6 +149,21 @@ Expect `intent: other`, `routed_agent: orchestrator`, and empty `chunks_related`
 
 Do not commit `.env`. `.env.example` is the shareable template.
 
+## Evaluation
+
+`evaluation/eval_set.json` has 30 labelled questions (12 HR, 12 Tech, 6 out of scope), written as paraphrases of the FAQ entries rather than copies.
+
+```powershell
+python evaluation/run_eval.py              # retrieval only (local, no LLM calls)
+python evaluation/run_eval.py --with-llm   # also checks the orchestrator's hr/tech/other classification
+```
+
+- **Retrieval:** hit@1, hit@3 and MRR for the expected FAQ chunk in the correct Chroma collection.
+- **Classification:** accuracy per intent plus a confusion summary and the list of wrong labels.
+- Output is saved to `evaluation/results.json`.
+
+Note: the question set is small and self-written, so treat the numbers as a regression check, not a benchmark.
+
 ## Known limitations
 
 - Only two specialists (HR and Tech). Other topics are declined.

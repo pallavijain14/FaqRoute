@@ -1,0 +1,34 @@
+{
+  "dataset_size": 30,
+  "model": "qwen/qwen3.8-27b",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "retrieval": {
+    "overall": {
+      "questions": 24,
+      "hit_at_1": 0.958,
+      "hit_at_3": 1.0,
+      "mrr": 0.979
+    },
+    "hr": {
+      "questions": 12,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr": 1.0
+    },
+    "tech": {
+      "questions": 12,
+      "hit_at_1": 0.917,
+      "hit_at_3": 1.0,
+      "mrr": 0.958
+    },
+    "misses": [
+      {
+        "question": "Where do I reset MFA for the VPN?",
+        "expected": "My VPN is not connecting. What should I do?",
+        "rank": 2
+      }
+    ]
+  },
+  "seconds": 4.0
+}
